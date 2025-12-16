@@ -1,0 +1,128 @@
+iata_code,name,municipality,iso_country,latitude_deg,longitude_deg,elevation_ft
+DPE,St Aubin Airport,Dieppe,FR,49.88249969482422,1.085279941558838,344.0
+CQF,Calais-Dunkerque Airport,Calais/Dunkerque,FR,50.962100982666016,1.954759955406189,12.0
+BYF,Albert-Bray Airport,Albert/Bray,FR,49.9715003967,2.69765996933,364.0
+LTQ,Le Touquet-Côte d'Opale Airport,Le Touquet-Paris-Plage,FR,50.51739883422852,1.6205899715423584,36.0
+XVS,Valenciennes-Denain Airport,Valenciennes/Denain,FR,50.325802,3.46126,165.0
+AGF,Agen-La Garenne Airport,Agen/La Garenne,FR,44.17470169067383,0.5905560255050659,204.0
+BOD,Bordeaux-Mérignac Airport,Bordeaux/Mérignac,FR,44.8283,-0.715556,162.0
+EGC,Bergerac-Roumanière Airport,Bergerac/Roumanière,FR,44.82529830932617,0.5186110138893127,171.0
+CNG,Cognac-Châteaubernard (BA 709) Air Base,Cognac/Châteaubernard,FR,45.65829849243164,-0.3174999952316284,102.0
+LRH,La Rochelle-Île de Ré Airport,La Rochelle/Île de Ré,FR,46.17919921875,-1.1952799558639526,74.0
+PIS,Poitiers-Biard Airport,Poitiers/Biard,FR,46.58769989013672,0.3066659867763519,423.0
+MCU,Montluçon-Guéret Airport,Montluçon/Guéret,FR,46.222599029541016,2.363960027694702,1497.0
+LIG,Limoges Airport,Limoges/Bellegarde,FR,45.86280059814453,1.1794400215148926,1300.0
+NIT,Niort-Souché Airport,Niort/Souché,FR,46.313477,-0.394529,203.0
+TLS,Toulouse-Blagnac Airport,Toulouse/Blagnac,FR,43.629101,1.36382,499.0
+PUF,Pau Pyrénées Airport,Pau/Pyrénées (Uzein),FR,43.380001068115234,-0.4186109900474548,616.0
+LDE,Tarbes-Lourdes-Pyrénées Airport,Tarbes/Lourdes/Pyrénées,FR,43.1786994934082,-0.0064389999024569,1260.0
+ANG,Angoulême-Brie-Champniers Airport,Angoulême/Brie/Champniers,FR,45.72919845581055,0.2214560061693191,436.0
+PGX,Périgueux-Bassillac Airport,Périgueux/Bassillac,FR,45.19810104370117,0.815555989742279,328.0
+XDA,Dax Seyresse Airport,Perigueux,FR,43.68920135498047,-1.0688899755477903,106.0
+BIQ,Biarritz-Anglet-Bayonne Airport,Biarritz/Anglet/Bayonne,FR,43.4683333,-1.5311111,245.0
+ZAO,Aérodrome de Cahors-Lalbenque,Cahors/Lalbenque,FR,44.351398,1.47528,912.0
+LBI,Albi-Le Séquestre Airport,Albi/Le Séquestre,FR,43.91389846801758,2.1130599975585938,564.0
+DCM,Castres-Mazamet Airport,Castres/Mazamet,FR,43.55630111694336,2.289180040359497,788.0
+RDZ,Rodez-Marcillac Airport,Rodez/Marcillac,FR,44.407901763916016,2.4826700687408447,1910.0
+RYN,Royan-Médis Airport,Royan/Médis,FR,45.62810134887695,-0.9725000262260436,72.0
+RCO,Rochefort-Saint-Agnant (BA 721) Airport,Rochefort/Saint-Agnant,FR,45.88779830932617,-0.9830560088157654,60.0
+IDY,Île d'Yeu Airport,Île d'Yeu,FR,46.71860122680664,-2.3911099433898926,79.0
+CMR,Colmar-Houssen Airport,Colmar/Houssen,FR,48.109901428222656,7.359010219573975,628.0
+DLE,Dole-Tavaux Airport,Dole/Tavaux,FR,47.042686,5.435063,645.0
+MVV,Megève Altiport,Megève,FR,45.823005,6.649406,4823.0
+OBS,Aubenas-Ardèche Méridional Airport,Aubenas/Ardèche Méridional,FR,44.544203,4.372192,923.0
+LPY,Le Puy-Loudes Airport,Le Puy/Loudes,FR,45.0806999206543,3.762890100479126,2731.0
+AHZ,Altiport L'Alpe d'Huez - Henri GIRAUD,L'Alpe d'Huez,FR,45.088299,6.08472,6102.0
+ETZ,Metz-Nancy-Lorraine Airport,Metz / Nancy,FR,48.9821014404,6.25131988525,870.0
+ANE,Angers-Loire Airport,Angers/Marcé,FR,47.560299,-0.312222,194.0
+BIA,Bastia-Poretta Airport,Bastia/Poretta,FR,42.55270004272461,9.48373031616211,26.0
+CLY,Calvi-Sainte-Catherine Airport,Calvi/Sainte-Catherine,FR,42.5244444,8.7930556,209.0
+FSC,Figari Sud-Corse Airport,Figari Sud-Corse,FR,41.500599,9.09778,85.0
+AJA,Ajaccio-Napoléon Bonaparte Airport,Ajaccio/Napoléon Bonaparte,FR,41.92359924316406,8.8029203414917,18.0
+PRP,Propriano Airport,Propriano,FR,41.66059875488281,8.889749526977539,13.0
+SOZ,Solenzara (BA 126) Air Base,Solenzara,FR,41.92440032958984,9.406000137329102,28.0
+AUF,Auxerre-Branches Airport,Auxerre/Branches,FR,47.85020065307617,3.497109889984131,523.0
+CMF,Chambéry-Savoie Airport,Chambéry/Aix-les-Bains,FR,45.63809967041016,5.880229949951172,779.0
+CFE,Clermont-Ferrand Auvergne Airport,Clermont-Ferrand/Auvergne,FR,45.7867012024,3.1691699028,1090.0
+BOU,Bourges Airport,Bourges,FR,47.058101654052734,2.3702800273895264,529.0
+QNJ,Annemasse Airport,Annemasse,FR,46.1920013428,6.268390178680001,1620.0
+CVF,Courchevel Airport,Courchevel,FR,45.396702,6.63472,6583.0
+LYS,Lyon Saint-Exupéry Airport,Lyon,FR,45.725556,5.081111,821.0
+SYT,Saint-Yan Airport,Saint-Yan,FR,46.41249847412109,4.0132598876953125,796.0
+RNE,Roanne-Renaison Airport,Roanne/Renaison,FR,46.05830001831055,4.001389980316162,1106.0
+NCY,Annecy-Haute-Savoie-Mont Blanc Airport,Annecy/Meythet,FR,45.9308333,6.1063889,1521.0
+GNB,Grenoble-Isère Airport,Saint-Étienne-de-Saint-Geoirs,FR,45.3629,5.32937,1302.0
+VAF,Valence-Chabeuil Airport,Valence/Chabeuil,FR,44.9216,4.9699,525.0
+VHY,Vichy-Charmeil Airport,Vichy/Charmeil,FR,46.169700622558594,3.4037399291992188,817.0
+AUR,Aurillac Airport,Aurillac,FR,44.89139938354492,2.4219400882720947,2096.0
+CHR,"Châteauroux-Déols ""Marcel Dassault"" Airport",Châteauroux/Déols,FR,46.860278,1.721111,529.0
+LYN,Lyon-Bron Airport,Lyon/Bron,FR,45.72719955444336,4.944270133972168,659.0
+CEQ,Cannes-Mandelieu Airport,Cannes/Mandelieu,FR,43.542,6.95348,13.0
+EBU,Saint-Étienne-Bouthéon Airport,Saint-Étienne/Bouthéon,FR,45.54059982299805,4.296390056610107,1325.0
+CCF,Carcassonne Airport,Carcassonne/Salvaza,FR,43.21599960327149,2.3063199520111084,433.0
+MRS,Marseille Provence Airport,Marseille,FR,43.439271922,5.22142410278,74.0
+NCE,Nice-Côte d'Azur Airport,Nice,FR,43.6584014893,7.215869903560001,12.0
+XOG,Orange-Caritat (BA 115) Air Base,Orange/Caritat,FR,44.14049911499024,4.866720199584961,197.0
+PGF,Perpignan-Rivesaltes (Llabanère) Airport,Perpignan/Rivesaltes,FR,42.74039840698242,2.8706700801849365,144.0
+CTT,Le Castellet Airport,Le Castellet,FR,43.25249862670898,5.785190105438232,1391.0
+BAE,Barcelonnette - Saint-Pons Airport,Le Castellet,FR,44.387198,6.609186,3714.0
+MPL,Montpellier-Méditerranée Airport,Montpellier/Méditerranée,FR,43.57619857788086,3.96301007270813,17.0
+BZR,Béziers-Vias Airport,Béziers/Vias,FR,43.32350158691406,3.353899955749512,56.0
+AVN,Avignon-Caumont Airport,Avignon/Caumont,FR,43.90729904174805,4.901830196380615,124.0
+MEN,Mende-Brenoux Airfield,Mende/Brénoux,FR,44.502102,3.53282,3362.0
+SCP,Mont-Dauphin - St-Crépin Airport,Mende,FR,44.701698,6.60028,2963.0
+BVA,Paris Beauvais Tillé Airport,Beauvais/Tillé,FR,49.45439910888672,2.1127800941467285,359.0
+EVX,Évreux-Fauville (BA 105) Air Base,Évreux/Fauville,FR,49.02870178222656,1.219859957695007,464.0
+LEH,Le Havre Octeville Airport,Le Havre/Octeville,FR,49.53390121459961,0.0880559980869293,313.0
+XCR,Châlons-Vatry Airport,Vatry,FR,48.7733333333,4.206111111,587.0
+LSO,Les Sables-d'Olonne Talmont Airport,Les Sables-d'Olonne,FR,46.476898193359375,-1.7227799892425537,105.0
+URO,Rouen Airport,Rouen/Vallée de Seine,FR,49.38420104980469,1.1748000383377075,512.0
+TUF,Tours-Val-de-Loire Airport,Tours/Val de Loire (Loire Valley),FR,47.4322013855,0.727605998516,357.0
+CET,Cholet Le Pontreau Airport,Cholet/Le Pontreau,FR,47.08209991455078,-0.8770639896392822,443.0
+LVA,Laval-Entrammes Airport,Laval/Entrammes,FR,48.03139877319336,-0.7429860234260559,330.0
+ORE,Orléans – Saint-Denis-de-l'Hôtel Airport,Orléans,FR,47.8969,2.16333,396.0
+LBG,Paris-Le Bourget Airport,Paris,FR,48.96939849853516,2.441390037536621,218.0
+CSF,Creil Air Base,Creil,FR,49.25350189208984,2.5191400051116943,291.0
+CDG,Charles de Gaulle International Airport,Paris,FR,49.012798,2.55,392.0
+JDP,Paris Issy-les-Moulineaux Heliport,Issy-les-Moulineaux,FR,48.83330154418945,2.272779941558838,112.0
+TNF,Toussus-le-Noble Airport,Toussus-le-Noble,FR,48.75189971923828,2.1061899662017822,538.0
+ORY,Paris-Orly Airport,Paris,FR,48.7233333,2.3794444,291.0
+POX,Aérodrome de Pontoise - Cormeilles en Vexin,Cormeilles-en-Vexin,FR,49.096667,2.040833,325.0
+VIY,Villacoublay-Vélizy (BA 107) Air Base,Villacoublay/Vélizy,FR,48.7741667,2.1916667,584.0
+NVS,Nevers-Fourchambault Airport,Nevers/Fourchambault,FR,47.00260162353516,3.1133298873901367,602.0
+XME,Maubeuge-Élesmes Airport,Maubeuge/Élesmes,FR,50.31050109863281,4.033120155334473,452.0
+LIL,Lille-Lesquin Airport,Lille/Lesquin,FR,50.563332,3.086886,157.0
+HZB,Merville-Calonne Airport,Merville/Calonne,FR,50.61840057373047,2.642240047454834,61.0
+XCZ,Charleville-Mézières Airport,Charleville-Mézières,FR,49.78390121459961,4.647079944610596,492.0
+BES,Brest Bretagne Airport,Brest/Guipavas,FR,48.447898864746094,-4.418540000915527,325.0
+CER,Cherbourg-Maupertus Airport,Cherbourg/Maupertus,FR,49.65010070800781,-1.4702800512313845,459.0
+DNR,Dinard-Pleurtuit-Saint-Malo Airport,Dinard/Pleurtuit/Saint-Malo,FR,48.58769989013672,-2.0799601078033447,219.0
+LBY,La Baule-Escoublac Airport,La Baule-Escoublac,FR,47.289398193359375,-2.346390008926392,105.0
+GFR,Granville Airport,Granville,FR,48.88309860229492,-1.564170002937317,45.0
+DOL,Deauville-Saint-Gatien Airport,Deauville,FR,49.3652992249,0.154305994511,479.0
+LRT,Lorient South Brittany (Bretagne Sud) Airport,Lorient/Lann/Bihoué,FR,47.76060104370117,-3.440000057220459,160.0
+EDM,La Roche-sur-Yon Airport,La Roche-sur-Yon/Les Ajoncs,FR,46.70190048217773,-1.3786300420761108,299.0
+LDV,Landivisiau Air Base,Landivisiau,FR,48.53030014038086,-4.151639938354492,348.0
+CFR,Caen-Carpiquet Airport,Caen/Carpiquet,FR,49.173301696777344,-0.449999988079071,256.0
+LME,Le Mans-Arnage Airport,Le Mans/Arnage,FR,47.94860076904297,0.2016669958829879,194.0
+RNS,Rennes-Saint-Jacques Airport,Rennes/Saint-Jacques,FR,48.0695,-1.73479,124.0
+LAI,Lannion-Côte de Granit Airport,Lannion,FR,48.754398,-3.47166,290.0
+UIP,Quimper-Cornouaille Airport,Quimper/Pluguffan,FR,47.97499847412109,-4.167789936065674,297.0
+NTE,Nantes Atlantique Airport,Nantes,FR,47.153198242200006,-1.61073005199,90.0
+SBK,Saint-Brieuc-Armor Airport,Saint-Brieuc/Armor,FR,48.5378,-2.85444,453.0
+MXN,Morlaix-Ploujean Airport,Morlaix/Ploujean,FR,48.6031990051,-3.81577992439,272.0
+VNE,Vannes-Meucon Airport,Vannes/Meucon,FR,47.72330093383789,-2.718559980392456,446.0
+SNR,Saint-Nazaire-Montoir Airport,Saint-Nazaire/Montoir,FR,47.3105556,-2.1566667,13.0
+BSL,EuroAirport Basel-Mulhouse-Freiburg Airport,Bâle/Mulhouse,FR,47.59,7.529167,885.0
+DIJ,Dijon-Bourgogne Airport,Dijon/Longvic,FR,47.268902,5.09,726.0
+MZM,Metz-Frescaty (BA 128) Air Base,Metz/Frescaty,FR,49.071701,6.13167,629.0
+EPL,Épinal-Mirecourt Airport,Épinal/Mirecourt,FR,48.325001,6.06998,1084.0
+BVE,Brive-Souillac,Brive la Gaillarde,FR,45.039722,1.485556,1016.0
+ENC,Nancy-Essey Airport,Nancy/Essey,FR,48.69210052490234,6.230460166931152,751.0
+BOR,Aéroparc de Belfort-Fontaine,Belfort,FR,47.655602,7.01083,1208.0
+RHE,Reims-Champagne (BA 112) Air Base,Reims/Champagne,FR,49.310001,4.05,312.0
+SXB,Strasbourg Airport,Strasbourg,FR,48.53829956054688,7.628230094909668,505.0
+TLN,Toulon-Hyères Airport,Toulon/Hyères/Le Palyvestre,FR,43.0973014832,6.14602994919,7.0
+FRJ,Fréjus Airport,Fréjus,FR,43.4175,6.7357,33.0
+FNI,Nîmes-Arles-Camargue Airport,Nîmes/Garons,FR,43.75740051269531,4.4163498878479,309.0
+LTT,La Môle Airport,La Môle,FR,43.205399,6.482,59.0
